@@ -16,6 +16,8 @@ Looking for data from a specific website? Most of the time someone has already b
 that handles pagination, blocking and data cleanup for you. This list collects scrapers that
 are **maintained, API-ready, and priced per result**, grouped by what you're trying to get.
 
+Public actors are published by [abotapi](https://apify.com/abotapi) and [abotapi-labs](https://apify.com/abotapi-labs) on Apify.
+
 ## How to Use
 
 Every scraper below runs on [Apify](https://apify.com/?utm_source=github&utm_medium=profile&utm_campaign=awesome-scrapers). Open one, enter a search or URL, and click **Start**.
@@ -373,6 +375,8 @@ for item in client.dataset(run.default_dataset_id).iterate_items():
 
 ## E-commerce & Marketplaces
 
+- **[Books.com.tw Scraper](https://apify.com/abotapi-labs/books-com-tw-scraper?utm_source=github&utm_medium=profile&utm_campaign=awesome-scrapers)** ([code & samples](https://github.com/abotapi/web-scrapers/tree/main/actors/books-com-tw-scraper)) - Scrape Books.com.tw (博客來) books, e-books, magazines, music and merchandise by keyword, category or URL. Extract prices, discounts…
+- **[PrettyLittleThing Scraper](https://apify.com/abotapi-labs/prettylittlething-com-scraper?utm_source=github&utm_medium=profile&utm_campaign=awesome-scrapers)** ([code & samples](https://github.com/abotapi/web-scrapers/tree/main/actors/prettylittlething-com-scraper)) - Scrape PrettyLittleThing (prettylittlething.com) and its brand collections such as boohoo, NastyGal, MissPap, Coast and Wallis: price…
 - **[Coupang Scraper](https://apify.com/abotapi/coupang-scraper?utm_source=github&utm_medium=profile&utm_campaign=awesome-scrapers)** ([code & samples](https://github.com/abotapi/coupang-scraper)) - Scrape Coupang.com products by keyword, category or URL. Extract 20+ fields including title, brand, price, discount, ratings, reviews…
 - **[Trendyol Scraper](https://apify.com/abotapi/trendyol-scraper?utm_source=github&utm_medium=profile&utm_campaign=awesome-scrapers)** ([code & samples](https://github.com/abotapi/web-scrapers/tree/main/actors/trendyol-scraper)) - Scrape Trendyol products, prices, ratings, badges, sellers, full reviews and Q&A. Search by keyword with filters, paste search…
 - **[bol.com Scraper](https://apify.com/abotapi/bol-com-scraper?utm_source=github&utm_medium=profile&utm_campaign=awesome-scrapers)** ([code & samples](https://github.com/abotapi/web-scrapers/tree/main/actors/bol-com-scraper)) - Scrape bol.com products: title, price, list price and discount, EAN, brand, images, condition, delivery, full specifications, ratings…
